@@ -1,0 +1,1 @@
+    protected $casts = ['departure_time' =,'arrival_time' =;
